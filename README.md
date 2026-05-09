@@ -2,6 +2,8 @@
 
 Backend service for aggregating and analyzing service usage metrics over customizable time ranges.
 
+This project is built using Clean Architecture principles with a layered design separating Domain, Application, Infrastructure, and Presentation (UI) layers. It follows Domain-Driven Design (DDD) practices to ensure high maintainability, testability, and separation of concerns
+
 This project provides optimized APIs for generating chart-ready analytical data such as:
 
 - Pie Charts
